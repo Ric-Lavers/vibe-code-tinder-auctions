@@ -1,0 +1,5 @@
+
+{
+  "name": "VibeCheck - Algolia Swipe discovery",
+  "description": "A Tinder-styled discovery app that uses Algolia-like search hits to build a preference vector for the user, featuring smooth swipe animations and AI-powered preference analysis."
+}
